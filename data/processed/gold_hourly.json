@@ -1,0 +1,146 @@
+[
+ {
+  "hour": 0,
+  "avg_aqi": 215.0,
+  "avg_pm25": 97.0,
+  "avg_traffic": 12.8
+ },
+ {
+  "hour": 1,
+  "avg_aqi": 215.5,
+  "avg_pm25": 97.0,
+  "avg_traffic": 9.6
+ },
+ {
+  "hour": 2,
+  "avg_aqi": 217.4,
+  "avg_pm25": 97.7,
+  "avg_traffic": 9.2
+ },
+ {
+  "hour": 3,
+  "avg_aqi": 218.3,
+  "avg_pm25": 98.3,
+  "avg_traffic": 10.0
+ },
+ {
+  "hour": 4,
+  "avg_aqi": 221.2,
+  "avg_pm25": 99.5,
+  "avg_traffic": 12.8
+ },
+ {
+  "hour": 5,
+  "avg_aqi": 229.5,
+  "avg_pm25": 103.2,
+  "avg_traffic": 18.1
+ },
+ {
+  "hour": 6,
+  "avg_aqi": 246.9,
+  "avg_pm25": 110.9,
+  "avg_traffic": 24.8
+ },
+ {
+  "hour": 7,
+  "avg_aqi": 260.1,
+  "avg_pm25": 118.4,
+  "avg_traffic": 33.1
+ },
+ {
+  "hour": 8,
+  "avg_aqi": 275.0,
+  "avg_pm25": 126.8,
+  "avg_traffic": 42.5
+ },
+ {
+  "hour": 9,
+  "avg_aqi": 274.6,
+  "avg_pm25": 126.1,
+  "avg_traffic": 50.6
+ },
+ {
+  "hour": 10,
+  "avg_aqi": 260.1,
+  "avg_pm25": 118.6,
+  "avg_traffic": 59.2
+ },
+ {
+  "hour": 11,
+  "avg_aqi": 234.8,
+  "avg_pm25": 105.4,
+  "avg_traffic": 65.7
+ },
+ {
+  "hour": 12,
+  "avg_aqi": 205.2,
+  "avg_pm25": 93.2,
+  "avg_traffic": 71.7
+ },
+ {
+  "hour": 13,
+  "avg_aqi": 177.3,
+  "avg_pm25": 82.5,
+  "avg_traffic": 74.4
+ },
+ {
+  "hour": 14,
+  "avg_aqi": 166.1,
+  "avg_pm25": 78.3,
+  "avg_traffic": 76.2
+ },
+ {
+  "hour": 15,
+  "avg_aqi": 178.2,
+  "avg_pm25": 82.7,
+  "avg_traffic": 75.6
+ },
+ {
+  "hour": 16,
+  "avg_aqi": 207.2,
+  "avg_pm25": 93.6,
+  "avg_traffic": 71.9
+ },
+ {
+  "hour": 17,
+  "avg_aqi": 237.0,
+  "avg_pm25": 106.2,
+  "avg_traffic": 66.1
+ },
+ {
+  "hour": 18,
+  "avg_aqi": 265.5,
+  "avg_pm25": 119.9,
+  "avg_traffic": 59.1
+ },
+ {
+  "hour": 19,
+  "avg_aqi": 275.6,
+  "avg_pm25": 127.4,
+  "avg_traffic": 50.9
+ },
+ {
+  "hour": 20,
+  "avg_aqi": 283.7,
+  "avg_pm25": 131.6,
+  "avg_traffic": 42.3
+ },
+ {
+  "hour": 21,
+  "avg_aqi": 278.9,
+  "avg_pm25": 128.3,
+  "avg_traffic": 33.2
+ },
+ {
+  "hour": 22,
+  "avg_aqi": 265.6,
+  "avg_pm25": 120.7,
+  "avg_traffic": 25.4
+ },
+ {
+  "hour": 23,
+  "avg_aqi": 249.7,
+  "avg_pm25": 112.1,
+  "avg_traffic": 18.3
+ }
+]

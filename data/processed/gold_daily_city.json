@@ -1,0 +1,702 @@
+[
+ {
+  "date": "2026-11-13",
+  "city": "Delhi",
+  "avg_aqi": 246.1,
+  "max_aqi": 356,
+  "aqi_category": "Poor",
+  "avg_pm25": 110.6,
+  "avg_pm10": 193.4,
+  "records": 240
+ },
+ {
+  "date": "2026-11-13",
+  "city": "Faridabad",
+  "avg_aqi": 246.2,
+  "max_aqi": 355,
+  "aqi_category": "Poor",
+  "avg_pm25": 111.5,
+  "avg_pm10": 197.6,
+  "records": 72
+ },
+ {
+  "date": "2026-11-13",
+  "city": "Ghaziabad",
+  "avg_aqi": 279.8,
+  "max_aqi": 434,
+  "aqi_category": "Poor",
+  "avg_pm25": 141.2,
+  "avg_pm10": 245.7,
+  "records": 72
+ },
+ {
+  "date": "2026-11-13",
+  "city": "Gurugram",
+  "avg_aqi": 305.0,
+  "max_aqi": 392,
+  "aqi_category": "Very Poor",
+  "avg_pm25": 138.8,
+  "avg_pm10": 243.5,
+  "records": 96
+ },
+ {
+  "date": "2026-11-13",
+  "city": "Noida",
+  "avg_aqi": 194.3,
+  "max_aqi": 355,
+  "aqi_category": "Moderate",
+  "avg_pm25": 91.2,
+  "avg_pm10": 159.6,
+  "records": 96
+ },
+ {
+  "date": "2026-11-14",
+  "city": "Delhi",
+  "avg_aqi": 240.4,
+  "max_aqi": 425,
+  "aqi_category": "Poor",
+  "avg_pm25": 112.3,
+  "avg_pm10": 197.9,
+  "records": 240
+ },
+ {
+  "date": "2026-11-14",
+  "city": "Faridabad",
+  "avg_aqi": 226.2,
+  "max_aqi": 348,
+  "aqi_category": "Poor",
+  "avg_pm25": 103.7,
+  "avg_pm10": 181.6,
+  "records": 72
+ },
+ {
+  "date": "2026-11-14",
+  "city": "Ghaziabad",
+  "avg_aqi": 285.3,
+  "max_aqi": 458,
+  "aqi_category": "Poor",
+  "avg_pm25": 139.7,
+  "avg_pm10": 244.3,
+  "records": 72
+ },
+ {
+  "date": "2026-11-14",
+  "city": "Gurugram",
+  "avg_aqi": 305.0,
+  "max_aqi": 381,
+  "aqi_category": "Very Poor",
+  "avg_pm25": 139.1,
+  "avg_pm10": 245.1,
+  "records": 96
+ },
+ {
+  "date": "2026-11-14",
+  "city": "Noida",
+  "avg_aqi": 168.9,
+  "max_aqi": 322,
+  "aqi_category": "Moderate",
+  "avg_pm25": 80.5,
+  "avg_pm10": 140.3,
+  "records": 96
+ },
+ {
+  "date": "2026-11-15",
+  "city": "Delhi",
+  "avg_aqi": 235.2,
+  "max_aqi": 435,
+  "aqi_category": "Poor",
+  "avg_pm25": 111.0,
+  "avg_pm10": 194.5,
+  "records": 240
+ },
+ {
+  "date": "2026-11-15",
+  "city": "Faridabad",
+  "avg_aqi": 207.5,
+  "max_aqi": 351,
+  "aqi_category": "Poor",
+  "avg_pm25": 95.0,
+  "avg_pm10": 167.2,
+  "records": 72
+ },
+ {
+  "date": "2026-11-15",
+  "city": "Ghaziabad",
+  "avg_aqi": 297.9,
+  "max_aqi": 427,
+  "aqi_category": "Poor",
+  "avg_pm25": 137.5,
+  "avg_pm10": 242.3,
+  "records": 72
+ },
+ {
+  "date": "2026-11-15",
+  "city": "Gurugram",
+  "avg_aqi": 289.3,
+  "max_aqi": 395,
+  "aqi_category": "Poor",
+  "avg_pm25": 130.0,
+  "avg_pm10": 228.0,
+  "records": 96
+ },
+ {
+  "date": "2026-11-15",
+  "city": "Noida",
+  "avg_aqi": 167.4,
+  "max_aqi": 318,
+  "aqi_category": "Moderate",
+  "avg_pm25": 79.1,
+  "avg_pm10": 139.3,
+  "records": 96
+ },
+ {
+  "date": "2026-11-16",
+  "city": "Delhi",
+  "avg_aqi": 235.9,
+  "max_aqi": 387,
+  "aqi_category": "Poor",
+  "avg_pm25": 109.1,
+  "avg_pm10": 190.5,
+  "records": 240
+ },
+ {
+  "date": "2026-11-16",
+  "city": "Faridabad",
+  "avg_aqi": 214.0,
+  "max_aqi": 332,
+  "aqi_category": "Poor",
+  "avg_pm25": 95.9,
+  "avg_pm10": 170.1,
+  "records": 72
+ },
+ {
+  "date": "2026-11-16",
+  "city": "Ghaziabad",
+  "avg_aqi": 289.9,
+  "max_aqi": 359,
+  "aqi_category": "Poor",
+  "avg_pm25": 128.9,
+  "avg_pm10": 223.1,
+  "records": 72
+ },
+ {
+  "date": "2026-11-16",
+  "city": "Gurugram",
+  "avg_aqi": 266.1,
+  "max_aqi": 344,
+  "aqi_category": "Poor",
+  "avg_pm25": 116.9,
+  "avg_pm10": 204.3,
+  "records": 96
+ },
+ {
+  "date": "2026-11-16",
+  "city": "Noida",
+  "avg_aqi": 181.1,
+  "max_aqi": 333,
+  "aqi_category": "Moderate",
+  "avg_pm25": 84.6,
+  "avg_pm10": 146.9,
+  "records": 96
+ },
+ {
+  "date": "2026-11-17",
+  "city": "Delhi",
+  "avg_aqi": 236.8,
+  "max_aqi": 409,
+  "aqi_category": "Poor",
+  "avg_pm25": 107.7,
+  "avg_pm10": 188.4,
+  "records": 240
+ },
+ {
+  "date": "2026-11-17",
+  "city": "Faridabad",
+  "avg_aqi": 218.3,
+  "max_aqi": 322,
+  "aqi_category": "Poor",
+  "avg_pm25": 96.3,
+  "avg_pm10": 169.3,
+  "records": 72
+ },
+ {
+  "date": "2026-11-17",
+  "city": "Ghaziabad",
+  "avg_aqi": 285.5,
+  "max_aqi": 350,
+  "aqi_category": "Poor",
+  "avg_pm25": 125.2,
+  "avg_pm10": 216.9,
+  "records": 72
+ },
+ {
+  "date": "2026-11-17",
+  "city": "Gurugram",
+  "avg_aqi": 244.0,
+  "max_aqi": 339,
+  "aqi_category": "Poor",
+  "avg_pm25": 108.3,
+  "avg_pm10": 189.2,
+  "records": 96
+ },
+ {
+  "date": "2026-11-17",
+  "city": "Noida",
+  "avg_aqi": 201.7,
+  "max_aqi": 327,
+  "aqi_category": "Poor",
+  "avg_pm25": 91.7,
+  "avg_pm10": 163.4,
+  "records": 96
+ },
+ {
+  "date": "2026-11-18",
+  "city": "Delhi",
+  "avg_aqi": 238.5,
+  "max_aqi": 380,
+  "aqi_category": "Poor",
+  "avg_pm25": 108.0,
+  "avg_pm10": 189.0,
+  "records": 240
+ },
+ {
+  "date": "2026-11-18",
+  "city": "Faridabad",
+  "avg_aqi": 214.2,
+  "max_aqi": 311,
+  "aqi_category": "Poor",
+  "avg_pm25": 94.5,
+  "avg_pm10": 164.1,
+  "records": 72
+ },
+ {
+  "date": "2026-11-18",
+  "city": "Ghaziabad",
+  "avg_aqi": 286.3,
+  "max_aqi": 351,
+  "aqi_category": "Poor",
+  "avg_pm25": 126.1,
+  "avg_pm10": 222.2,
+  "records": 72
+ },
+ {
+  "date": "2026-11-18",
+  "city": "Gurugram",
+  "avg_aqi": 242.8,
+  "max_aqi": 344,
+  "aqi_category": "Poor",
+  "avg_pm25": 107.1,
+  "avg_pm10": 188.3,
+  "records": 96
+ },
+ {
+  "date": "2026-11-18",
+  "city": "Noida",
+  "avg_aqi": 203.7,
+  "max_aqi": 327,
+  "aqi_category": "Poor",
+  "avg_pm25": 92.2,
+  "avg_pm10": 160.9,
+  "records": 96
+ },
+ {
+  "date": "2026-11-19",
+  "city": "Delhi",
+  "avg_aqi": 239.5,
+  "max_aqi": 389,
+  "aqi_category": "Poor",
+  "avg_pm25": 108.4,
+  "avg_pm10": 190.0,
+  "records": 240
+ },
+ {
+  "date": "2026-11-19",
+  "city": "Faridabad",
+  "avg_aqi": 215.4,
+  "max_aqi": 323,
+  "aqi_category": "Poor",
+  "avg_pm25": 95.5,
+  "avg_pm10": 167.1,
+  "records": 72
+ },
+ {
+  "date": "2026-11-19",
+  "city": "Ghaziabad",
+  "avg_aqi": 276.7,
+  "max_aqi": 352,
+  "aqi_category": "Poor",
+  "avg_pm25": 121.7,
+  "avg_pm10": 213.8,
+  "records": 72
+ },
+ {
+  "date": "2026-11-19",
+  "city": "Gurugram",
+  "avg_aqi": 234.1,
+  "max_aqi": 335,
+  "aqi_category": "Poor",
+  "avg_pm25": 103.1,
+  "avg_pm10": 180.8,
+  "records": 96
+ },
+ {
+  "date": "2026-11-19",
+  "city": "Noida",
+  "avg_aqi": 206.3,
+  "max_aqi": 336,
+  "aqi_category": "Poor",
+  "avg_pm25": 93.8,
+  "avg_pm10": 165.2,
+  "records": 96
+ },
+ {
+  "date": "2026-11-20",
+  "city": "Delhi",
+  "avg_aqi": 231.4,
+  "max_aqi": 374,
+  "aqi_category": "Poor",
+  "avg_pm25": 105.3,
+  "avg_pm10": 183.9,
+  "records": 240
+ },
+ {
+  "date": "2026-11-20",
+  "city": "Faridabad",
+  "avg_aqi": 209.5,
+  "max_aqi": 324,
+  "aqi_category": "Poor",
+  "avg_pm25": 93.3,
+  "avg_pm10": 164.3,
+  "records": 72
+ },
+ {
+  "date": "2026-11-20",
+  "city": "Ghaziabad",
+  "avg_aqi": 265.7,
+  "max_aqi": 404,
+  "aqi_category": "Poor",
+  "avg_pm25": 119.6,
+  "avg_pm10": 210.2,
+  "records": 72
+ },
+ {
+  "date": "2026-11-20",
+  "city": "Gurugram",
+  "avg_aqi": 201.1,
+  "max_aqi": 324,
+  "aqi_category": "Poor",
+  "avg_pm25": 90.9,
+  "avg_pm10": 158.0,
+  "records": 96
+ },
+ {
+  "date": "2026-11-20",
+  "city": "Noida",
+  "avg_aqi": 210.2,
+  "max_aqi": 388,
+  "aqi_category": "Poor",
+  "avg_pm25": 98.0,
+  "avg_pm10": 172.8,
+  "records": 96
+ },
+ {
+  "date": "2026-11-21",
+  "city": "Delhi",
+  "avg_aqi": 223.5,
+  "max_aqi": 366,
+  "aqi_category": "Poor",
+  "avg_pm25": 102.2,
+  "avg_pm10": 179.6,
+  "records": 240
+ },
+ {
+  "date": "2026-11-21",
+  "city": "Faridabad",
+  "avg_aqi": 206.5,
+  "max_aqi": 349,
+  "aqi_category": "Poor",
+  "avg_pm25": 93.8,
+  "avg_pm10": 165.1,
+  "records": 72
+ },
+ {
+  "date": "2026-11-21",
+  "city": "Ghaziabad",
+  "avg_aqi": 229.4,
+  "max_aqi": 427,
+  "aqi_category": "Poor",
+  "avg_pm25": 111.6,
+  "avg_pm10": 197.4,
+  "records": 72
+ },
+ {
+  "date": "2026-11-21",
+  "city": "Gurugram",
+  "avg_aqi": 156.4,
+  "max_aqi": 305,
+  "aqi_category": "Moderate",
+  "avg_pm25": 75.4,
+  "avg_pm10": 132.6,
+  "records": 96
+ },
+ {
+  "date": "2026-11-21",
+  "city": "Noida",
+  "avg_aqi": 243.6,
+  "max_aqi": 413,
+  "aqi_category": "Poor",
+  "avg_pm25": 111.7,
+  "avg_pm10": 196.2,
+  "records": 96
+ },
+ {
+  "date": "2026-11-22",
+  "city": "Delhi",
+  "avg_aqi": 216.7,
+  "max_aqi": 421,
+  "aqi_category": "Poor",
+  "avg_pm25": 101.4,
+  "avg_pm10": 178.5,
+  "records": 240
+ },
+ {
+  "date": "2026-11-22",
+  "city": "Faridabad",
+  "avg_aqi": 229.8,
+  "max_aqi": 345,
+  "aqi_category": "Poor",
+  "avg_pm25": 105.3,
+  "avg_pm10": 183.0,
+  "records": 72
+ },
+ {
+  "date": "2026-11-22",
+  "city": "Ghaziabad",
+  "avg_aqi": 217.7,
+  "max_aqi": 384,
+  "aqi_category": "Poor",
+  "avg_pm25": 104.2,
+  "avg_pm10": 181.7,
+  "records": 72
+ },
+ {
+  "date": "2026-11-22",
+  "city": "Gurugram",
+  "avg_aqi": 128.3,
+  "max_aqi": 223,
+  "aqi_category": "Moderate",
+  "avg_pm25": 66.4,
+  "avg_pm10": 115.8,
+  "records": 96
+ },
+ {
+  "date": "2026-11-22",
+  "city": "Noida",
+  "avg_aqi": 276.0,
+  "max_aqi": 408,
+  "aqi_category": "Poor",
+  "avg_pm25": 123.1,
+  "avg_pm10": 213.9,
+  "records": 96
+ },
+ {
+  "date": "2026-11-23",
+  "city": "Delhi",
+  "avg_aqi": 216.6,
+  "max_aqi": 418,
+  "aqi_category": "Poor",
+  "avg_pm25": 102.2,
+  "avg_pm10": 178.6,
+  "records": 240
+ },
+ {
+  "date": "2026-11-23",
+  "city": "Faridabad",
+  "avg_aqi": 245.6,
+  "max_aqi": 377,
+  "aqi_category": "Poor",
+  "avg_pm25": 112.6,
+  "avg_pm10": 198.2,
+  "records": 72
+ },
+ {
+  "date": "2026-11-23",
+  "city": "Ghaziabad",
+  "avg_aqi": 236.2,
+  "max_aqi": 345,
+  "aqi_category": "Poor",
+  "avg_pm25": 106.3,
+  "avg_pm10": 188.4,
+  "records": 72
+ },
+ {
+  "date": "2026-11-23",
+  "city": "Gurugram",
+  "avg_aqi": 156.1,
+  "max_aqi": 302,
+  "aqi_category": "Moderate",
+  "avg_pm25": 75.5,
+  "avg_pm10": 132.6,
+  "records": 96
+ },
+ {
+  "date": "2026-11-23",
+  "city": "Noida",
+  "avg_aqi": 287.7,
+  "max_aqi": 357,
+  "aqi_category": "Poor",
+  "avg_pm25": 126.7,
+  "avg_pm10": 222.9,
+  "records": 96
+ },
+ {
+  "date": "2026-11-24",
+  "city": "Delhi",
+  "avg_aqi": 228.5,
+  "max_aqi": 363,
+  "aqi_category": "Poor",
+  "avg_pm25": 103.3,
+  "avg_pm10": 181.2,
+  "records": 240
+ },
+ {
+  "date": "2026-11-24",
+  "city": "Faridabad",
+  "avg_aqi": 255.5,
+  "max_aqi": 375,
+  "aqi_category": "Poor",
+  "avg_pm25": 118.1,
+  "avg_pm10": 207.5,
+  "records": 72
+ },
+ {
+  "date": "2026-11-24",
+  "city": "Ghaziabad",
+  "avg_aqi": 259.9,
+  "max_aqi": 340,
+  "aqi_category": "Poor",
+  "avg_pm25": 113.6,
+  "avg_pm10": 200.0,
+  "records": 72
+ },
+ {
+  "date": "2026-11-24",
+  "city": "Gurugram",
+  "avg_aqi": 210.3,
+  "max_aqi": 324,
+  "aqi_category": "Poor",
+  "avg_pm25": 94.2,
+  "avg_pm10": 164.1,
+  "records": 96
+ },
+ {
+  "date": "2026-11-24",
+  "city": "Noida",
+  "avg_aqi": 272.7,
+  "max_aqi": 357,
+  "aqi_category": "Poor",
+  "avg_pm25": 120.3,
+  "avg_pm10": 210.1,
+  "records": 96
+ },
+ {
+  "date": "2026-11-25",
+  "city": "Delhi",
+  "avg_aqi": 245.4,
+  "max_aqi": 349,
+  "aqi_category": "Poor",
+  "avg_pm25": 107.7,
+  "avg_pm10": 188.1,
+  "records": 240
+ },
+ {
+  "date": "2026-11-25",
+  "city": "Faridabad",
+  "avg_aqi": 267.6,
+  "max_aqi": 359,
+  "aqi_category": "Poor",
+  "avg_pm25": 118.3,
+  "avg_pm10": 209.7,
+  "records": 72
+ },
+ {
+  "date": "2026-11-25",
+  "city": "Ghaziabad",
+  "avg_aqi": 273.2,
+  "max_aqi": 411,
+  "aqi_category": "Poor",
+  "avg_pm25": 124.9,
+  "avg_pm10": 220.9,
+  "records": 72
+ },
+ {
+  "date": "2026-11-25",
+  "city": "Gurugram",
+  "avg_aqi": 255.5,
+  "max_aqi": 338,
+  "aqi_category": "Poor",
+  "avg_pm25": 112.1,
+  "avg_pm10": 199.4,
+  "records": 96
+ },
+ {
+  "date": "2026-11-25",
+  "city": "Noida",
+  "avg_aqi": 244.8,
+  "max_aqi": 352,
+  "aqi_category": "Poor",
+  "avg_pm25": 108.3,
+  "avg_pm10": 188.0,
+  "records": 96
+ },
+ {
+  "date": "2026-11-26",
+  "city": "Delhi",
+  "avg_aqi": 249.9,
+  "max_aqi": 351,
+  "aqi_category": "Poor",
+  "avg_pm25": 108.7,
+  "avg_pm10": 189.5,
+  "records": 240
+ },
+ {
+  "date": "2026-11-26",
+  "city": "Faridabad",
+  "avg_aqi": 254.6,
+  "max_aqi": 340,
+  "aqi_category": "Poor",
+  "avg_pm25": 112.4,
+  "avg_pm10": 195.6,
+  "records": 72
+ },
+ {
+  "date": "2026-11-26",
+  "city": "Ghaziabad",
+  "avg_aqi": 281.9,
+  "max_aqi": 385,
+  "aqi_category": "Poor",
+  "avg_pm25": 135.6,
+  "avg_pm10": 236.6,
+  "records": 72
+ },
+ {
+  "date": "2026-11-26",
+  "city": "Gurugram",
+  "avg_aqi": 285.8,
+  "max_aqi": 347,
+  "aqi_category": "Poor",
+  "avg_pm25": 124.3,
+  "avg_pm10": 219.8,
+  "records": 96
+ },
+ {
+  "date": "2026-11-26",
+  "city": "Noida",
+  "avg_aqi": 223.2,
+  "max_aqi": 332,
+  "aqi_category": "Poor",
+  "avg_pm25": 99.1,
+  "avg_pm10": 171.7,
+  "records": 96
+ }
+]

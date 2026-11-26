@@ -1,0 +1,43 @@
+{
+ "total_records": 8064,
+ "bronze_records": 8064,
+ "stations": 24,
+ "cities": [
+  "Delhi",
+  "Faridabad",
+  "Ghaziabad",
+  "Gurugram",
+  "Noida"
+ ],
+ "date_from": "2026-11-13T00:00:00+05:30",
+ "date_to": "2026-11-26T23:00:00+05:30",
+ "days": 14,
+ "ncr_avg_aqi": 235.8,
+ "city_avg_aqi": {
+  "Delhi": 234.6,
+  "Faridabad": 229.4,
+  "Ghaziabad": 269.0,
+  "Gurugram": 234.3,
+  "Noida": 220.1
+ },
+ "worst_station": "Loni, Ghaziabad",
+ "best_station": "Lodhi Road (IMD)",
+ "active_alerts": 24,
+ "quality": {
+  "bronze_records": 8064,
+  "silver_records": 8064,
+  "duplicates_or_invalid_dropped": 0,
+  "null_aqi": 0,
+  "stations_reporting": 24,
+  "cities_covered": 5,
+  "category_distribution": {
+   "Good": 0,
+   "Satisfactory": 346,
+   "Moderate": 2534,
+   "Poor": 2537,
+   "Very Poor": 2619,
+   "Severe": 28
+  }
+ },
+ "source": "generator-fallback"
+}

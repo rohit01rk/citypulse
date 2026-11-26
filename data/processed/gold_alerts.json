@@ -1,0 +1,242 @@
+[
+ {
+  "station_id": "GHZ-03",
+  "station_name": "Loni, Ghaziabad",
+  "city": "Ghaziabad",
+  "aqi": 385,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T08:00:00+05:30",
+  "message": "AQI 385 (Very Poor) at Loni, Ghaziabad, Ghaziabad -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "GHZ-02",
+  "station_name": "Indirapuram, Ghaziabad",
+  "city": "Ghaziabad",
+  "aqi": 355,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T09:00:00+05:30",
+  "message": "AQI 355 (Very Poor) at Indirapuram, Ghaziabad, Ghaziabad -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-09",
+  "station_name": "Wazirpur",
+  "city": "Delhi",
+  "aqi": 351,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T20:00:00+05:30",
+  "message": "AQI 351 (Very Poor) at Wazirpur, Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "GGN-03",
+  "station_name": "Manesar",
+  "city": "Gurugram",
+  "aqi": 347,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T20:00:00+05:30",
+  "message": "AQI 347 (Very Poor) at Manesar, Gurugram -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "GGN-02",
+  "station_name": "Vikas Sadan, Gurugram",
+  "city": "Gurugram",
+  "aqi": 343,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T19:00:00+05:30",
+  "message": "AQI 343 (Very Poor) at Vikas Sadan, Gurugram, Gurugram -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-03",
+  "station_name": "IGI Airport (T3)",
+  "city": "Delhi",
+  "aqi": 341,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T21:00:00+05:30",
+  "message": "AQI 341 (Very Poor) at IGI Airport (T3), Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "FBD-02",
+  "station_name": "Ballabgarh, Faridabad",
+  "city": "Faridabad",
+  "aqi": 340,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T08:00:00+05:30",
+  "message": "AQI 340 (Very Poor) at Ballabgarh, Faridabad, Faridabad -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "FBD-01",
+  "station_name": "Sector 16A, Faridabad",
+  "city": "Faridabad",
+  "aqi": 338,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T20:00:00+05:30",
+  "message": "AQI 338 (Very Poor) at Sector 16A, Faridabad, Faridabad -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "GGN-04",
+  "station_name": "Golf Course Road, Gurugram",
+  "city": "Gurugram",
+  "aqi": 334,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T21:00:00+05:30",
+  "message": "AQI 334 (Very Poor) at Golf Course Road, Gurugram, Gurugram -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "NOI-03",
+  "station_name": "Sector 1, Noida",
+  "city": "Noida",
+  "aqi": 332,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T09:00:00+05:30",
+  "message": "AQI 332 (Very Poor) at Sector 1, Noida, Noida -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-01",
+  "station_name": "Anand Vihar",
+  "city": "Delhi",
+  "aqi": 331,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T21:00:00+05:30",
+  "message": "AQI 331 (Very Poor) at Anand Vihar, Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "GGN-01",
+  "station_name": "Sector 51, Gurugram",
+  "city": "Gurugram",
+  "aqi": 328,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T20:00:00+05:30",
+  "message": "AQI 328 (Very Poor) at Sector 51, Gurugram, Gurugram -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-06",
+  "station_name": "Dwarka Sector 8",
+  "city": "Delhi",
+  "aqi": 326,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T21:00:00+05:30",
+  "message": "AQI 326 (Very Poor) at Dwarka Sector 8, Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-08",
+  "station_name": "Patparganj",
+  "city": "Delhi",
+  "aqi": 322,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T20:00:00+05:30",
+  "message": "AQI 322 (Very Poor) at Patparganj, Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-04",
+  "station_name": "Punjabi Bagh",
+  "city": "Delhi",
+  "aqi": 317,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T09:00:00+05:30",
+  "message": "AQI 317 (Very Poor) at Punjabi Bagh, Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-07",
+  "station_name": "Mandir Marg",
+  "city": "Delhi",
+  "aqi": 313,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T08:00:00+05:30",
+  "message": "AQI 313 (Very Poor) at Mandir Marg, Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-02",
+  "station_name": "RK Puram",
+  "city": "Delhi",
+  "aqi": 308,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T09:00:00+05:30",
+  "message": "AQI 308 (Very Poor) at RK Puram, Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-10",
+  "station_name": "Lodhi Road (IMD)",
+  "city": "Delhi",
+  "aqi": 307,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T20:00:00+05:30",
+  "message": "AQI 307 (Very Poor) at Lodhi Road (IMD), Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "NOI-02",
+  "station_name": "Sector 116, Noida",
+  "city": "Noida",
+  "aqi": 304,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T21:00:00+05:30",
+  "message": "AQI 304 (Very Poor) at Sector 116, Noida, Noida -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "NOI-04",
+  "station_name": "Knowledge Park III, Greater Noida",
+  "city": "Noida",
+  "aqi": 304,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T07:00:00+05:30",
+  "message": "AQI 304 (Very Poor) at Knowledge Park III, Greater Noida, Noida -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "DEL-05",
+  "station_name": "Rohini",
+  "city": "Delhi",
+  "aqi": 303,
+  "category": "Very Poor",
+  "level": "critical",
+  "timestamp": "2026-11-26T21:00:00+05:30",
+  "message": "AQI 303 (Very Poor) at Rohini, Delhi -- avoid outdoor exertion; wear an N95 mask outdoors."
+ },
+ {
+  "station_id": "FBD-03",
+  "station_name": "NIT, Faridabad",
+  "city": "Faridabad",
+  "aqi": 291,
+  "category": "Poor",
+  "level": "warning",
+  "timestamp": "2026-11-26T09:00:00+05:30",
+  "message": "AQI 291 (Poor) at NIT, Faridabad, Faridabad -- sensitive groups should reduce prolonged outdoor exertion."
+ },
+ {
+  "station_id": "GHZ-01",
+  "station_name": "Vasundhara, Ghaziabad",
+  "city": "Ghaziabad",
+  "aqi": 290,
+  "category": "Poor",
+  "level": "warning",
+  "timestamp": "2026-11-26T21:00:00+05:30",
+  "message": "AQI 290 (Poor) at Vasundhara, Ghaziabad, Ghaziabad -- sensitive groups should reduce prolonged outdoor exertion."
+ },
+ {
+  "station_id": "NOI-01",
+  "station_name": "Sector 62, Noida",
+  "city": "Noida",
+  "aqi": 250,
+  "category": "Poor",
+  "level": "warning",
+  "timestamp": "2026-11-26T10:00:00+05:30",
+  "message": "AQI 250 (Poor) at Sector 62, Noida, Noida -- sensitive groups should reduce prolonged outdoor exertion."
+ }
+]
