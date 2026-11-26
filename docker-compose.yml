@@ -1,0 +1,23 @@
+services:
+  kafka:
+    image: bitnami/kafka:3.7
+    environment: [KAFKA_CFG_NODE_ID=0, KAFKA_CFG_PROCESS_ROLES=controller,broker, KAFKA_CFG_LISTENERS=PLAINTEXT://:9092,CONTROLLER://:9093, KAFKA_CFG_CONTROLLER_QUORUM_VOTERS=0@kafka:9093]
+    ports: ["9092:9092"]
+  clickhouse:
+    image: clickhouse/clickhouse-server:24.3
+    ports: ["8123:8123", "9000:9000"]
+    volumes: ["./clickhouse:/docker-entrypoint-initdb.d"]
+  airflow:
+    image: apache/airflow:2.9.1
+    environment: [AIRFLOW__CORE__LOAD_EXAMPLES=False]
+    ports: ["8080:8080"]
+    volumes: ["./airflow/dags:/opt/airflow/dags", "./:/opt/citypulse"]
+    command: standalone
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    ports: ["8000:8000"]
+    volumes: ["./data:/app/data"]
+  web:
+    build: .
+    ports: ["3000:3000"]
+    depends_on: [api]
