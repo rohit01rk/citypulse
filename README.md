@@ -78,7 +78,37 @@ flowchart LR
 | Live Map | `/map` | Leaflet map of NCR, CPCB colour-coded AQI markers with station popups, category legend |
 | Analytics Explorer | `/analytics` | City/date/pollutant filters, daily city charts, pollutant-by-city, hourly pattern chart + 24-hour AQI heat strip, daily city table |
 | Alerts Centre | `/alerts` | Critical (AQI > 300) and Warning (201–300) alert cards generated from the last 48 h |
-| Pipeline Monitor | `/pipeline` | Pipeline stages, real run summary, data-quality category distribution |
+| Pipeline Monitor | `/pipeline` | Pipeline stages, real run summary, data-quality category distribution (also available inside the admin console) |
+| Admin Login | `/admin/login` | Demo admin login screen (credentials below) |
+| Admin Dashboard | `/admin` | Operator overview KPIs + quick links (login required) |
+| Station Management | `/admin/stations` | Searchable/filterable table of all 24 stations (login required) |
+| Admin Pipeline Monitor | `/admin/pipeline` | Pipeline stages, run summary, data quality (login required) |
+| Alert Rules | `/admin/alerts` | CPCB bands, alert threshold rules, current alerts (login required) |
+
+## Admin & Client Dashboards
+CityPulse has **two views of the same data**, split by who is using the system:
+
+**Client Dashboard (public, no login)** — for citizens, students and anyone who
+wants to check Delhi NCR air quality:
+- `/` Command Dashboard, `/map` Live Map, `/analytics` Analytics Explorer,
+  `/alerts` Alerts Centre. The top navigation is labelled "CLIENT · PUBLIC VIEW".
+
+**Admin Dashboard (login required)** — for the operator running the platform:
+- `/admin/login` — login screen. **Demo credentials: username `admin`,
+  password `citypulse123`** (checked client-side for the project demo and shown
+  on the login screen; a production system would use a server-side auth service).
+  A successful login sets `sessionStorage citypulse_admin=1`; the admin layout
+  (`components/AdminShell.js`) guards every other `/admin` page and redirects
+  back to the login screen when that flag is missing. Logout clears it.
+- `/admin` — system overview: records processed (8,064), stations reporting
+  (24/24), cities (5), NCR average AQI (235.8), active alerts (24), city averages.
+- `/admin/stations` — station management: all 24 stations with latest/average
+  AQI, category and reporting status, with search and city filter.
+- `/admin/pipeline` — the Pipeline Monitor inside the admin console.
+- `/admin/alerts` — alert rules: CPCB category bands and the threshold rules
+  exactly as implemented (`gold_alerts()` in `pipeline/transform.py`: last
+  48 h, one alert per station at its worst reading, AQI > 300 critical,
+  201–300 warning), plus the current 24 alerts (21 critical, 3 warning).
 
 ## Data sources
 Live clients exist in `ingestion/api_clients.py` (CPCB via data.gov.in, env
@@ -142,8 +172,8 @@ docker compose up
 ## File structure
 ```
 citypulse/
-├── app/                  Next.js pages: page.js (dashboard), map/, analytics/, alerts/, pipeline/
-├── components/           Nav.js, Charts.js (Recharts), MapView.js (Leaflet, dynamic ssr:false)
+├── app/                  Next.js pages: page.js (dashboard), map/, analytics/, alerts/, pipeline/, admin/ (login, dashboard, stations, pipeline, alerts)
+├── components/           Nav.js (client nav), AdminShell.js (admin sidebar + login guard), Charts.js (Recharts), MapView.js (Leaflet, dynamic ssr:false)
 ├── lib/                  data.js + citypulse-data.json (gold data consumed by the UI)
 ├── ingestion/            stations.py (24 stations), generator.py, api_clients.py (CPCB/OpenWeather)
 ├── pipeline/             transform.py (Bronze→Silver→Gold, appendix code), run_pipeline.py

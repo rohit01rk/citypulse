@@ -13,7 +13,7 @@
 - Worst station (period avg): **Loni, Ghaziabad** · Best: **Lodhi Road (IMD), Delhi**
 - **24 active alerts** generated (last 48 h, AQI > 200)
 - Category distribution: Satisfactory 346, Moderate 2,534, Poor 2,537, Very Poor 2,619, Severe 28, Good 0
-- Tests: **9 pytest tests, all passing** · Next.js build: **passes, 5 routes** (/, /map, /analytics, /alerts, /pipeline)
+- Tests: **9 pytest tests, all passing** · Next.js build: **passes, 10 routes** — client: /, /map, /analytics, /alerts, /pipeline · admin: /admin, /admin/login, /admin/stations, /admin/pipeline, /admin/alerts
 - Appendix code for the report: **`pipeline/transform.py`** (transformation logic) and **`backend/main.py`** (FastAPI) — both well commented for this purpose.
 
 ## Likely viva Q&A
@@ -49,6 +49,9 @@ models/ contains dbt-style SQL (staging + gold models + schema tests) expressing
 
 **Q11. Scalability / future scope?**
 Partitioned ClickHouse tables, Kafka streaming ingestion, Spark replacing the pure-Python transform at volume, live CPCB keys, AQI forecasting (ML on the silver layer), more cities, and public-health alert subscriptions.
+
+**Q13. Do you have admin and client dashboards? What is the difference?**
+Yes — two views of the same gold-layer data, split by user role. The **Client Dashboard** is public with no login, for citizens checking air quality: Command Dashboard (`/`), Live Map (`/map`), Analytics Explorer (`/analytics`) and Alerts Centre (`/alerts`); its navigation is labelled "CLIENT · PUBLIC VIEW" and carries an "Admin Login" link. The **Admin Dashboard** is the operator console at `/admin`, reached through a login screen (`/admin/login`, demo credentials admin / citypulse123, shown on the screen). Login sets a session flag (`sessionStorage citypulse_admin=1`) and the admin layout guards every admin page, redirecting to the login screen when the flag is absent; logout clears it. Inside, the admin gets the system overview (records, stations reporting, alerts, city averages), **Station Management** (`/admin/stations` — searchable/filterable table of all 24 stations), the **Pipeline Monitor** (`/admin/pipeline`) and **Alert Rules** (`/admin/alerts` — CPCB bands and the threshold rules as implemented in the pipeline). The difference: clients *consume* the analytics; the admin *operates the platform behind them* — same data, different responsibilities. (The demo login is client-side by design for the viva; production would move authentication to a server-side auth service.)
 
 **Q12. What was the hardest part?**
 Correct CPCB AQI maths (breakpoint interpolation + max sub-index rule) and making Leaflet build cleanly in Next.js SSR (solved with dynamic ssr:false + divIcons instead of default marker images).
